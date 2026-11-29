@@ -70,8 +70,9 @@ Within each epic, abbreviated dependency Txx means the same epic; in a comma-sep
 | Task | Status | Evidence |
 |---|---|---|
 | E01-T01 | Done | [Project baseline](docs/project-baseline.md) and [learning report](docs/learning/E01-T01-project-baseline.md). Project-local Git was initialized here to commit the baseline. |
+| E01-T02 | Done | Scaffold commit `64a7794`, [local setup guide](README.md) and [clean-clone verification](docs/learning/E01-T02-project-scaffold.md#10--testing-quality-assurance-and-verification). |
 
-E01-T02 is the next eligible task. E01-T01 established the planning baseline for F01. F01 implementation and story checks remain assigned to later tasks.
+E01-T03 is the next eligible task in the first-sprint sequence. E01-T01 established the planning baseline for F01. F01 implementation and story checks remain assigned to later tasks.
 
 ## 4. Deferred backlog (not committed)
 | Epic | Feature | Discovery and engineering tasks | Entry gate |
